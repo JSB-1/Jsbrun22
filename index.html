@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>러닝시대</title>
+    <style>
+        p{
+            font-size: larger;
+        }
+    </style>
+</head>
+<body>
+    <div style="font-size: xx-large;">
+        <h1 style="background-color: rgb(77, 78, 121); text-align: center;"><span style="color: aliceblue;">Running</span></h1>
+    </div>
+
+    <h2>지금은 러닝할 시간 </h2>
+    <h2 id="clock"></h2>
+    <script>
+        function setClock(){
+            let now = new Date();
+            let s = now.getHours() + ':' + now.getMinutes() + ':' + now.getSeconds();
+            document.getElementById('clock').innerHTML = s;
+            setTimeout('setClock()', 1000);
+        }
+        setClock();
+    </script>
+    <h2> 간단한 응답을 시작으로 러닝에 대해서 알아봅시다.</h2>
+    
+
+
+
+
+    <hr>
+    <h1 style="font-size: larger;">1. 주에 운동을 몇 일 하나요?</h1>
+    <div style="font-size: larger;">
+        <form>
+            <input type="radio" name="m" value="1">
+            1일
+            <input type="radio" name="m"value="2">
+            2일
+            <input type="radio" name="m"value="3">
+            3일
+            <input type="radio" name="m"value="4">
+            4일
+            <input type="radio" name="m"value="5">
+            5일 이상
+        </form>
+    </div>
+
+    <h1 style="font-size: larger;">2. 어떤 운동을 즐겨 하나요?</h1>
+    <div style="font-size: larger;">
+        <form>
+            <input type="radio" name="m"value="1">
+            러닝(+유산소 운동)
+            <input type="radio" name="m"value="2">
+            헬스(+근력 운동)
+            <input type="radio" name="m"value="3">
+            스포츠(축구, 야구, 농구 등)
+            <input type="radio" name="m"value="4">
+            홈트
+        </form>
+    </div>
+
+    <h1 style="font-size: larger;">3. 러닝을 하신다면 어떤 장소에서 하나요?</h1>
+    <div style="font-size: larger;">
+        <form>
+            <input type="radio" name="m"value="1">
+            운동장(달리기 트랙)
+            <input type="radio" name="m"value="2">
+            헬스장(런닝머신, 트레드밀)
+            <input type="radio" name="m"value="3">
+            공원, 도심
+        </form>
+    </div>
+    <br>
+    <form>
+        <p>러닝을 시작하며 이루고 싶은 목표가 있다면 작성해주세요!</p>
+        <textarea cols="50" rows="5"></textarea>
+    </form>
+
+    <hr>
+
+    <img src="img/run.jpg">
+    <p>러닝을 꾸준히 하면 심장과 폐 기능이 튼튼해져 산소를 효율적으로 사용하게 됩니다. 이는 일상 활동에 필요한 에너지가 늘어난다는 뜻이며, 자연스럽게 하루가 덜 지치고 활력이 넘치게 됩니다.</p>
+    <p>러닝은 칼로리 소모율이 매우 높습니다. 억지로 식단을 조절하지 않아도, 꾸준히 달리기만 해도 체중 관리에 큰 도움을 받을 수 있습니다. </p>
+    <p>복잡하고 답답한 머릿속을 비우는 데는 달리기만 한 것이 없습니다. 러닝 중에는 스트레스를 날려주는 엔도르핀 같은 행복 호르몬이 분비되어 우울감 해소와 기분 전환에 매우 효과적입니다.</p>
+    <p>처음에는 5분 뛰는 것도 힘들 수 있습니다. 하지만 포기하지 않고 1km, 3km, 그리고 5km를 완주했을 때의 성취감은 일상에서 쉽게 느낄 수 없는 긍정적인 힘을 줍니다. 이 경험들이 쌓여 '나도 해낼 수 있다'는 자신감으로 이어집니다.</p>
+    <p>저도 러닝을 본격적으로 시작한 기간이 길지는 않지만 몇 개월동안 러닝을 하면서 성취감과 뿌듯함을 느낄 수 있었고 삶의 활력이 이전보다 훨씬 좋아지는 것을 느낄 수 있었습니다.</p>
+    <p>남들보다 느려도 괜찮습니다. 오늘 내가 편안하게 달릴 수 있는 페이스로 시작하고, 조금씩 거리를 늘려가세요. 러닝은 경쟁이 아닌, 어제의 나를 이기는 즐거운 도전입니다. 시작해보세요!</p>
+    <p>밑의 3가지는 제가 정리해드린 러닝 정보들 입니다. 참고해주세요!</p>
+
+
+    <ul style="font-size:large;" >
+        <li><a href="good.html">러닝의 장점과 효과</a></li>
+        <li><a href="shoe.html">러닝 입문자를 위한 러닝화 소개</a></li>
+        <li><a href="maraton.html">2025년 12월 마라톤 일정</a></li>
+    </ul>
+
+</body>
+</html>
